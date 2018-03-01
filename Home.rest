@@ -1,0 +1,13 @@
+=========================
+Welcome to the test wiki!
+=========================
+
+This wiki is written in reStructuredText to see how this work on Github.
+
++--------------------+--------------+
+|Name                |Description   |
++====================+==============+
+|reTstructuredText   |Very good     |
++--------------------+--------------+
+|Markdown            |ok            |
++--------------------+--------------+
